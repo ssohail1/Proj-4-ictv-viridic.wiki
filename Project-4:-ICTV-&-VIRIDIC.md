@@ -1,2 +1,2 @@
-Welcome to the Proj-4-ictv-viridic wiki!
-Edit wiki to discuss project updates and next steps
+Welcome to the Proj-4-ictv-viridic wiki! - Edit wiki - Add project updates and next steps
+
