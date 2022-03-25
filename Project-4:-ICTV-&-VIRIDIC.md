@@ -11,10 +11,10 @@ Sidra: Completed installation of required R packages and dependencies and instal
 
 **Checklist for completion by Monday 03-28-2022:**
 
-Jacob:
+Jacob: Try to run 1 fasta file in VIRIDIC
 
-Rhea:
+Rhea: Continue retrieving sequences with the reutils package
 
-Sabrina:
+Sabrina: If completed running the current code (03-21-2022) then can update the NCBI slide in Google Slides and upload a screenshot of what a fasta file looks like to the Google Slides
 
-Sidra:
+Sidra: Update Google Slides presentation & retrieve sequences with reutils
