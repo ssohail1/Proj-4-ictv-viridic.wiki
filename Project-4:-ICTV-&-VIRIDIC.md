@@ -15,6 +15,6 @@ Jacob: Try to run 1 fasta file in VIRIDIC
 
 Rhea: Continue retrieving sequences with the reutils package
 
-Sabrina: If completed running the current code (03-21-2022) then can update the NCBI slide in Google Slides and upload a screenshot of what a fasta file looks like to the Google Slides
+Sabrina: If completed running the current code (03-21-2022) then can update the NCBI slide in Google Slides & upload a screenshot of what a fasta file looks like to the Google Slides and also try read in the csv file and save the third sheet as a new file using pandas in python - this will be saved as a python file and uploaded to GitHub.
 
 Sidra: Update Google Slides presentation & retrieve sequences with reutils
