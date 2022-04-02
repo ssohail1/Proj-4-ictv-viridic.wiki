@@ -1,3 +1,21 @@
+**Week of 03-28-2022**
+***
+
+Jacob: Trial run of VIRIDIC with sample data
+
+Sidra: Format sample data header as: ">NC_number NCBI Name | ICTV species name | ICTV genus name | ICTV family name" and update Google Slides
+
+Rhea: Work on retrieving accession ids and fasta sequences
+
+Sabrina: Write a python script that will use pandas to read the complete ICTV Master Species .xlsx file and write a new species only .txt or .csv file.
+
+**Checklist for completion by Monday 03-28-2022:**
+
+Everyone committed to Proj-4-ictv-viridic repository
+
+Everyone worked on the Google Slides presentation
+
+
 **Week of 03-21-2022**
 ***
 
