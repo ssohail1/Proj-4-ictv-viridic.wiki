@@ -15,6 +15,7 @@ Everyone committed to Proj-4-ictv-viridic repository
 
 Everyone worked on the Google Slides presentation
 
+***
 
 **Week of 03-21-2022**
 ***
