@@ -9,7 +9,7 @@ Rhea: Work on retrieving accession ids and fasta sequences
 
 Sabrina: Write a python script that will use pandas to read the complete ICTV Master Species .xlsx file and write a new species only .txt or .csv file.
 
-**Checklist for completion by Monday 03-28-2022:**
+**Checklist for completion by Monday 04-04-2022:**
 
 Everyone committed to Proj-4-ictv-viridic repository
 
