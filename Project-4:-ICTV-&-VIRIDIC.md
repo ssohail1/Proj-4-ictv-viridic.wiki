@@ -1,3 +1,26 @@
+**Week of 04-04-2022**
+***
+
+Sabrina: Update documentation about intergenomic similarity distance algorithm that is used by VIRIDIC. Add each link to BLAST Wiki Page with a description.
+
+Jacob: Run BLAST with first 30 species FASTA seqs - these may not have the modified headers
+
+Rhea: Write Python script that will modify headers of FASTA seqs and checking if can download FASTA seqs through this tool: https://github.com/ncbi/datasets 
+
+Sidra: Write Rscript for retrieving FASTA seqs for first 30 species.
+
+**Checklist for completion by Monday 04-11-2022:**
+
+Sidra: Have the FASTA seqs for first 30 species - if does not work then modify Rscript or use the ncbi dataset tool
+
+Rhea: Have tried or installed the ncbi dataset tool
+
+Sabrina: update on how to implement the intergenomic similarity distance algorithm that is used by VIRIDIC
+
+Jacob: BLAST test run with 30 species FASTA seqs - and next step to parse the BLAST output
+
+***
+
 **Week of 03-28-2022**
 ***
 
