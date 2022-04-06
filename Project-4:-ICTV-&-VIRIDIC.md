@@ -5,7 +5,7 @@ Sabrina: Update documentation about intergenomic similarity distance algorithm t
 
 Jacob: Run BLAST with first 30 species FASTA seqs - these may not have the modified headers
 
-Rhea: Write Python script that will modify headers of FASTA seqs and checking if can download FASTA seqs through this tool: https://github.com/ncbi/datasets 
+Rhea: Check if can download FASTA seqs through this tool: https://github.com/ncbi/datasets 
 
 Sidra: Write Rscript for retrieving FASTA seqs for first 30 species.
 
