@@ -21,6 +21,8 @@ There are two steps we utilize to solve our problem.
 
 3. In order to implement the above formulas we will be using a web service. [#1](https://ggdc.dsmz.de/victor_background.php#) and utilize their VICTOR program.
 
+***
+
 
 CORRECTION 4/18/22 The formula we will be using to calculate intergenomic distances is below:
 ![image](https://user-images.githubusercontent.com/98773783/163895124-d0726464-2e1b-40f3-8ab3-1f97affa260f.png)
