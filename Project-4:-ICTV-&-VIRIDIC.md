@@ -1,3 +1,37 @@
+**Week of 04-25-2022**
+***
+
+
+
+**Checklist for completion by Monday 05-02-2022:**
+
+
+
+***
+
+**Week of 04-18-2022**
+***
+
+
+
+**Checklist for completion by Monday 04-25-2022:**
+
+
+
+***
+
+
+**Week of 04-11-2022**
+***
+
+
+
+**Checklist for completion by Monday 04-18-2022:**
+
+
+
+***
+
 **Week of 04-04-2022**
 ***
 
