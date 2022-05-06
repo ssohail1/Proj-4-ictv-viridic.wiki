@@ -1,10 +1,17 @@
 **Week of 04-25-2022**
 ***
 
+Jacob: work through getting run times and memory use from the blast, sort blast, and distance calculation python scripts; get run-time and memory use for python wrapper run2.py; add results to the presentation
 
+Rhea: work through presentation - introduction, tools, and limitations
+
+Sabrina: Add to presentation about the comparison to other tools slide
+
+Sidra: work through getting run times and memory use from the fullfastadownload and accessions R scripts and for the modify_fasta python script ; add results to the presentation
 
 **Checklist for completion by Monday 05-02-2022:**
 
+Everyone has completed adding their parts to the presentation
 
 
 ***
@@ -12,10 +19,24 @@
 **Week of 04-18-2022**
 ***
 
+Jacob: work through parsing blast output and getting totident
+
+Rhea: update about ncbi_datasets
+
+Sabrina: update documentation about the intergenomic similarity distance calculation python script
+
+Sidra: resolve rentrez request errors
 
 
 **Checklist for completion by Monday 04-25-2022:**
 
+Jacob: get totident calculation python script
+
+Rhea: work through updating readme and try to modify fasta headers
+
+Sabrina: look into writing code for the distance calculation in python
+
+Sidra: have accession IDs for majority of species, write/finish code for modifying fasta headers in python
 
 
 ***
@@ -24,11 +45,24 @@
 **Week of 04-11-2022**
 ***
 
+Jacob: Run BLAST and sort output 
+
+Rhea: ncbi_datasets code
+
+Sabrina: Add code about the distance equation
+
+Sidra: work through rentrez
 
 
 **Checklist for completion by Monday 04-18-2022:**
 
+Jacob: sort BLAST output
 
+Rhea: ncbi_datasets and alternative solutions
+
+Sabrina: look through documentation for distance equation
+
+Sidra: run through rentrez, modifying headers, and getting accession IDs
 
 ***
 
