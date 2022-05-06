@@ -58,7 +58,7 @@ Sidra: work through rentrez
 
 Jacob: sort BLAST output
 
-Rhea: ncbi_datasets and alternative solutions
+Rhea: ncbi_datasets and look into alternative solutions
 
 Sabrina: look through documentation for distance equation
 
